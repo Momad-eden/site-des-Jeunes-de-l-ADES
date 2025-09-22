@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "title": "Les jeunes au cœur de l’écologie 🌱",
+    "subtitle": "Ensemble, construisons un Sénégal plus vert et durable.",
+    "image": "src/images/mvt-de-jeune.jpg"
+  },
+  "adhesion": {
+    "text": "Adhérer",
+    "link": "https://forms.gle/TON-LIEN-GOOGLE-FORM"
+  },
+  "newsletter": {
+    "title": "Reste connecté 🌍",
+    "subtitle": "Abonne-toi à notre newsletter pour recevoir toutes les infos.",
+    "buttonText": "S’inscrire",
+    "link": "https://TON-LIEN-MAILCHIMP"
+  },
+  "activites": [
+   {
+      "title": "Nettoyage des plages",
+      "description": "Les jeunes s’organisent régulièrement pour débarrasser nos plages des déchets plastiques.",
+      "image": "src/images/Slide-JDE-Echanges-avec-Catherine-Candelier-1024x491-640x480.jpeg"
+    }, 
+    {
+      "title": "Sensibilisation",
+      "description": "Nous allons dans les écoles et universités pour éduquer les jeunes sur l’écologie.",
+      "image": "src/images/img-salla.jpeg"
+    },
+    {
+      "title": "Plantation d’arbres",
+      "description": "Des campagnes de reboisement sont organisées pour reverdir nos villes.",
+      "image": "src/images/jeunes-ades.jpeg"
+    },
+    {
+      "title": "Nettoyage des plages",
+      "description": "Les jeunes s’organisent régulièrement pour débarrasser nos plages des déchets plastiques.",
+      "image": "src/images/Slide-JDE-Echanges-avec-Catherine-Candelier-1024x491-640x480.jpeg"
+    }, 
+    {
+      "title": "Sensibilisation",
+      "description": "Nous allons dans les écoles et universités pour éduquer les jeunes sur l’écologie.",
+      "image": "src/images/img-salla.jpeg"
+    },
+    {
+      "title": "Plantation d’arbres",
+      "description": "Des campagnes de reboisement sont organisées pour reverdir nos villes.",
+      "image": "src/images/jeunes-ades.jpeg"
+    }
+  ],
+  "actualites": [
+    {
+      "title": "Campagne verte 2025",
+      "date": "10 Septembre 2025",
+      "content": "Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes."
+    },
+    {
+      "title": "Forum des jeunes écologistes",
+      "date": "15 Octobre 2025",
+      "content": "Un grand rassemblement des jeunes pour discuter de l’avenir écologique du Sénégal."
+    },
+    {
+      "title": "tourner desjeunes",
+      "date": "23 Decembre 2025",
+      "content": "Un grand rassemblement des jeunes pour discuter de l’avenir écologique du Sénégal."
+    },
+    {
+      "title": "Campagne verte 2025",
+      "date": "10 Septembre 2025",
+      "content": "Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes.Lancement de la campagne de reboisement organisée par les jeunes."
+    },
+    {
+      "title": "tourner desjeunes",
+      "date": "23 Decembre 2025",
+      "content": "Un grand rassemblement des jeunes pour discuter de l’avenir écologique du Sénégal."
+    }
+  ],
+  "evenements": [
+    {
+      "title": "Plantation d’arbres à Bambey",
+      "date": "5 Novembre 2025",
+      "lieu": "Université Aliou diop de Bambey",
+      "description": "Reboisement participatif organisé par les jeunes de l’ADES.",
+      "image": "images/evenement1.jpg"
+    },
+    {
+      "title": "Journée de sensibilisation",
+      "date": "20 Novembre 2025",
+      "lieu": "Saint louis",
+      "description": "Ateliers et conférences dans les universités pour sensibiliser à l’écologie.",
+      "image": "images/evenement2.jpg"
+    },
+    {
+      "title": "Journée de mobilisation",
+      "date": "01 Janvier 2026",
+      "lieu": "Dakar",
+      "description": "Ateliers et conférences dans les universités pour sensibiliser à l’écologie.",
+      "image": "images/evenement2.jpg"
+    }
+  ]
+}
